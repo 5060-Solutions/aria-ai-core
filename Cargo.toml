@@ -75,10 +75,10 @@ reqwest = { version = "0.13", default-features = false, features = [
 ], optional = true }
 fs4 = { version = "1.1", optional = true }
 # `bundled` so the schema does not depend on whatever SQLite the OS ships.
-rusqlite = { version = "0.43", features = ["bundled"], optional = true }
+rusqlite = { version = "0.44", features = ["bundled"], optional = true }
 aes-gcm = { version = "0.11", optional = true }
 rand = { version = "0.10", optional = true }
-uniffi = { version = "0.28", features = ["cli"], optional = true }
+uniffi = { version = "0.33", features = ["cli"], optional = true }
 
 # Optional inference deps. `llama-cpp-2` explicitly does not follow semver —
 # pin it exactly (see docs/on-device-model-research.md §5.4).
